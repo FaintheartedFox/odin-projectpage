@@ -1,0 +1,152 @@
+body {
+    height: auto;
+}
+
+h1, h2 {
+    margin: 0;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+a:link {
+    color: white;
+}
+
+.navbar-section,
+.hero-section, footer {
+    background-color: #1f2a38;
+    color: #f7f9fa;
+}
+
+/*NAV THINGS*/
+nav {
+    display: flex;
+    padding: 8px 64px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 32px;
+    gap: 2em;
+}
+
+.nav-links {
+    display: flex;
+    gap: 16px;
+}
+
+/*HERO*/
+.hero-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 64px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    max-width: 280px;
+    gap: 8px;
+}
+
+.hero-button {
+    display: flex;
+    background-color: #3b82f5;
+    border-radius: 4px;
+    width: 80px;
+    color: white;
+    justify-content: center;
+    padding: 2px 0px;
+}
+
+.hero-image img {
+    height: 240px;
+    object-fit: contain;
+}
+
+/*INFO*/
+.info-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 40px;
+}
+
+.info-bag {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+
+.info-header {
+    margin-bottom: 24px;
+}
+
+.info-pic {
+    border-style: solid;
+    border-color: #3b82f5;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    height: 80px;
+    width: 80px;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 96px;
+}
+
+.info-text {
+    margin-top: 8px;
+}
+
+/*QUOTE*/
+.quote-section {
+    background-color: #e4e6eb;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 80px;
+}
+
+.quote-author {
+    align-self: flex-end;
+}
+
+/*CTA*/
+.cta-block {
+    display: flex;
+    background-color: #3b82f5;
+    color: white;
+    margin: 40px 60px;
+    border-radius: 8px;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.cta-button {
+    border-style: solid;
+    border-color: white;
+    border-width: 1px;
+    border-radius: 4px;
+    align-self: center;
+    padding: 4px 16px;
+}
+
+/*FOOTER*/
+footer {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
